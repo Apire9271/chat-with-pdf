@@ -1,0 +1,20 @@
+# Core Dependencies
+streamlit>=1.29.0
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langchain-community>=0.0.10
+langchain-text-splitters>=0.0.1
+langchain-chroma>=0.1.0
+langchain-core>=0.1.0
+
+# Vector Database
+chromadb>=0.4.22
+
+# PDF Processing
+pypdf>=3.17.4
+
+# OpenAI
+openai>=1.6.1
+
+# Additional utilities
+python-dotenv>=1.0.0
