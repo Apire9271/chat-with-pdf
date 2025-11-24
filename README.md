@@ -61,7 +61,7 @@ Sube archivos PDF y haz preguntas sobre su contenido usando inteligencia artific
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/chat-with-pdf.git
+git clone https://github.com/Apire9271/chat-with-pdf.git
 cd chat-with-pdf
 ```
 
